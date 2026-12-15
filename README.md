@@ -59,7 +59,7 @@ NOTE: this is only valid for ~3 months which you then need to update
 7. Copy its value and paste into the integration config.
 
 The url looks like this:
-https://apimgw-pub.ica.se/sverige/digx/shopping-list/v1/api/row/ab95586e-ffd3-4927-bfc7-85d1c5193dbb
+https://apim-pub.gw.ica.se/sverige/digx/shopping-list/v1/api/row/ab95586e-ffd3-4927-bfc7-85d1c5193dbb
 with 'ab95586e-ffd3-4927-bfc7-85d1c5193dbb' being your list_id
 
 
